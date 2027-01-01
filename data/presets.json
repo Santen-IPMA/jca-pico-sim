@@ -1,0 +1,546 @@
+[
+ {
+  "id": "demo-nk",
+  "kind": "demo",
+  "label": "Fictional eye asset",
+  "note": "Fictional asset for demonstration. No real product, company or trial.",
+  "asset": {
+   "name": "Corvelin (fictional)",
+   "inn": "lumicortide (fictional)",
+   "ta": "ophthalmology",
+   "rare": true,
+   "indication": "Treatment of moderate (stage 2) or severe (stage 3) neurotrophic keratitis in adults.",
+   "mechanism": "Topical nerve growth factor mimetic peptide, eye drops four times daily for 8 weeks.",
+   "evidence": "Two phase 3, double-masked, randomised trials vs vehicle (8 weeks of treatment). Primary endpoint complete corneal healing on fluorescein staining at week 8; secondary endpoints corneal sensitivity, best-corrected visual acuity, time to healing, recurrence up to week 48 and safety. No active comparator.",
+   "cutoff": "2028-06-30",
+   "blind": false
+  }
+ },
+ {
+  "id": "JCA-MP-2024-06",
+  "kind": "backtest",
+  "label": "Tovorafenib backtest",
+  "note": "Blind backtest against the published JCA (JCA-MP-2024-06). The scope is sealed in this file and is sent to the model only in the scoring step.",
+  "asset": {
+   "name": "Ojemda",
+   "inn": "tovorafenib",
+   "ta": "oncology",
+   "rare": true,
+   "indication": "Patients 6 months of age and older with paediatric LGG harbouring a BRAF fusion or rearrangement, or BRAF V600 mutation, who have received one or more prior systemic therapies",
+   "mechanism": "Oral, brain-penetrant type II pan-RAF inhibitor, once weekly.",
+   "evidence": "FIREFLY-1: phase 2, open-label, single-arm trial in patients aged 6 months to 25 years with relapsed or progressive paediatric low-grade glioma harbouring an activating RAF alteration after at least one prior systemic therapy. Primary endpoint objective response rate (RANO-HGG, independent review); secondary endpoints include response by RAPNO, duration of response, progression-free survival and safety. No randomised comparator.",
+   "cutoff": "2025-06-06",
+   "blind": true
+  },
+  "truth": {
+   "jca": "JCA-MP-2024-06",
+   "source": "https://health.ec.europa.eu/publications/jca-report-tovorafenib-ojemda_en",
+   "report": "https://health.ec.europa.eu/document/download/395c2ba0-849a-4f3b-9251-aa2495b3efd7_en?filename=hta_jca_mp_202406_tovorafenib_report_en.pdf",
+   "populations": [
+    {
+     "id": "1",
+     "label": "Full claimed indication",
+     "definition": "Patients 6 months and older with paediatric LGG harbouring a BRAF fusion/rearrangement or BRAF V600 mutation, after 1+ prior systemic therapy"
+    },
+    {
+     "id": "2",
+     "label": "BRAF V600E, age > 1 year",
+     "definition": "Patients > 1 year with paediatric LGG harbouring a BRAF V600E mutation, after 1+ prior systemic therapy"
+    },
+    {
+     "id": "3",
+     "label": "BRAF fusion/rearrangement or V600 non-E",
+     "definition": "Patients 6 months and older with paediatric LGG harbouring a BRAF fusion/rearrangement or BRAF V600 (non-E) mutation, after 1+ prior systemic therapy"
+    }
+   ],
+   "picos": [
+    {
+     "n": 1,
+     "pop": "1",
+     "comparator": "Individualised treatment: vinblastine; carboplatin + vincristine; TPCV; dabrafenib + trametinib; everolimus; bevacizumab + chemotherapy",
+     "comp_type": "individualised"
+    },
+    {
+     "n": 2,
+     "pop": "1",
+     "comparator": "Individualised treatment: vinblastine; carboplatin + vincristine; TPCV; dabrafenib + trametinib",
+     "comp_type": "individualised"
+    },
+    {
+     "n": 3,
+     "pop": "1",
+     "comparator": "Carboplatin + vincristine",
+     "comp_type": "single"
+    },
+    {
+     "n": 4,
+     "pop": "1",
+     "comparator": "Vinblastine",
+     "comp_type": "single"
+    },
+    {
+     "n": 5,
+     "pop": "2",
+     "comparator": "Dabrafenib + trametinib",
+     "comp_type": "single"
+    },
+    {
+     "n": 6,
+     "pop": "2",
+     "comparator": "Individualised treatment: vinblastine; carboplatin + vincristine",
+     "comp_type": "individualised"
+    },
+    {
+     "n": 7,
+     "pop": "3",
+     "comparator": "Trametinib",
+     "comp_type": "single"
+    },
+    {
+     "n": 8,
+     "pop": "3",
+     "comparator": "Individualised treatment: vinblastine; carboplatin + vincristine",
+     "comp_type": "individualised"
+    }
+   ],
+   "removed": 0,
+   "outcomes": [
+    "Safety (per outcomes guidance)",
+    "Overall survival",
+    "Progression-free survival (time-to-event; 6- and 12-month rates; RAPNO and RANO)",
+    "Objective response (RAPNO and RANO)",
+    "HRQoL, generic (PedsQL 4.0 Generic Core / SF-36)",
+    "HRQoL, disease-specific (PedsQL 3.0 Cancer Module / EORTC QLQ-C30)",
+    "Symptoms of the disease",
+    "Symptomatic disease control",
+    "CR, PR or SD lasting at least 6 and 12 months",
+    "General and cognitive fatigue"
+   ],
+   "outcomes_descriptive": [
+    "Duration of response",
+    "Time to response",
+    "Best overall response"
+   ],
+   "subgroups": [
+    "Prior lines of therapy (1 vs 2+)",
+    "Age"
+   ],
+   "extracted_by": "JCA Atlas (santen-ipma.github.io/jca-atlas), from Section 1 and 3 of the published report"
+  }
+ },
+ {
+  "id": "JCA-MP-2024-16",
+  "kind": "backtest",
+  "label": "Lurbinectedin backtest",
+  "note": "Blind backtest against the published JCA (JCA-MP-2024-16). The scope is sealed in this file and is sent to the model only in the scoring step.",
+  "asset": {
+   "name": "Zepzelca",
+   "inn": "lurbinectedin",
+   "ta": "oncology",
+   "rare": true,
+   "indication": "Lurbinectedin in combination with atezolizumab for the maintenance treatment of adult patients with ES-SCLC whose disease has not progressed after first-line induction therapy with atezolizumab, carboplatin and etoposide",
+   "mechanism": "Alkylating agent that inhibits oncogenic transcription, given with atezolizumab (anti-PD-L1).",
+   "evidence": "IMforte: phase 3, open-label, randomised trial in adults with extensive-stage SCLC without progression after four cycles of induction with atezolizumab, carboplatin and etoposide. Lurbinectedin + atezolizumab vs atezolizumab alone as maintenance. Co-primary endpoints progression-free survival (independent review) and overall survival.",
+   "cutoff": "2025-09-08",
+   "blind": true
+  },
+  "truth": {
+   "jca": "JCA-MP-2024-16",
+   "source": "https://health.ec.europa.eu/publications/joint-clinical-assessment-report-lurbinectedin-zepzelca_en",
+   "report": "https://health.ec.europa.eu/document/download/3e0c8eac-10fd-4573-84e8-19cdf9efb384_en?filename=hta_jca_mp_202416_lurbinectedin_report_en.pdf",
+   "populations": [
+    {
+     "id": "1",
+     "label": "Full claimed indication",
+     "definition": "Adults with ES-SCLC whose disease has not progressed after 1L induction with atezolizumab, carboplatin and etoposide"
+    }
+   ],
+   "picos": [
+    {
+     "n": 1,
+     "pop": "1",
+     "comparator": "Atezolizumab monotherapy",
+     "comp_type": "single"
+    }
+   ],
+   "removed": 0,
+   "outcomes": [
+    "Safety (per outcomes guidance)",
+    "Overall survival",
+    "Symptoms of the disease",
+    "HRQoL, generic (SF-36)",
+    "HRQoL, disease-specific (EORTC QLQ-C30, QLQ-LC13)",
+    "Health status (EQ-5D)",
+    "Progression-free survival",
+    "Progression-free survival 2",
+    "Objective response rate",
+    "Complete response rate",
+    "Duration of response",
+    "Immune-related adverse events"
+   ],
+   "outcomes_descriptive": [],
+   "subgroups": [
+    "Prophylactic cranial irradiation",
+    "Brain metastases",
+    "Measurable disease (PR/SD) vs no measurable disease (CR)"
+   ],
+   "extracted_by": "JCA Atlas (santen-ipma.github.io/jca-atlas), from Section 1 and 3 of the published report"
+  }
+ },
+ {
+  "id": "JCA-MP-2024-17",
+  "kind": "backtest",
+  "label": "Tarlatamab backtest",
+  "note": "Blind backtest against the published JCA (JCA-MP-2024-17). The scope is sealed in this file and is sent to the model only in the scoring step.",
+  "asset": {
+   "name": "Imdylltra",
+   "inn": "tarlatamab",
+   "ta": "oncology",
+   "rare": false,
+   "indication": "Monotherapy for the treatment of adult patients with ES-SCLC who require systemic therapy following disease progression on or after 1L treatment with platinum-based chemotherapy",
+   "mechanism": "Bispecific T-cell engager targeting DLL3 and CD3, intravenous.",
+   "evidence": "DeLLphi-304: phase 3, open-label, randomised trial in adults with SCLC progressing on or after first-line platinum-based chemotherapy (with or without a PD-(L)1 inhibitor). Tarlatamab vs investigator's choice of topotecan, lurbinectedin or amrubicin. Primary endpoint overall survival; secondary endpoints include progression-free survival, response, patient-reported outcomes and safety.",
+   "cutoff": "2025-09-29",
+   "blind": true
+  },
+  "truth": {
+   "jca": "JCA-MP-2024-17",
+   "source": "https://health.ec.europa.eu/publications/joint-clinical-assessment-report-tarlatamab-imdylltra_en",
+   "report": "https://health.ec.europa.eu/document/download/ddff70a2-7bf7-4727-ac83-35a0c37dc0a5_en?filename=hta_jca_mp_202417_tarlatamab_report_en_0.pdf",
+   "populations": [
+    {
+     "id": "A",
+     "label": "Platinum-resistant (TFI < 3 months)",
+     "definition": "Adults with ES-SCLC progressing on or within 3 months after 1L platinum-based chemotherapy"
+    },
+    {
+     "id": "B",
+     "label": "Platinum-sensitive (TFI ≥ 3 months)",
+     "definition": "Adults with ES-SCLC progressing at least 3 months after 1L platinum-based chemotherapy"
+    },
+    {
+     "id": "C",
+     "label": "RFI ≤ 6 months or unsuitable for rechallenge",
+     "definition": "Adults with ES-SCLC progressing during or after 1L platinum-based therapy with RFI ≤ 6 months, or unsuitable for platinum retreatment"
+    },
+    {
+     "id": "D",
+     "label": "RFI > 6 months, suitable for rechallenge",
+     "definition": "Adults with ES-SCLC progressing after 1L platinum-based therapy with RFI > 6 months, suitable for platinum retreatment"
+    }
+   ],
+   "picos": [
+    {
+     "n": 1,
+     "pop": "A",
+     "comparator": "Topotecan",
+     "comp_type": "single"
+    },
+    {
+     "n": 2,
+     "pop": "A",
+     "comparator": "CAV",
+     "comp_type": "single"
+    },
+    {
+     "n": 3,
+     "pop": "B",
+     "comparator": "Platinum rechallenge",
+     "comp_type": "single"
+    },
+    {
+     "n": 4,
+     "pop": "B",
+     "comparator": "Topotecan",
+     "comp_type": "single"
+    },
+    {
+     "n": 5,
+     "pop": "B",
+     "comparator": "CAV",
+     "comp_type": "single"
+    },
+    {
+     "n": 6,
+     "pop": "C",
+     "comparator": "Topotecan OR CAV",
+     "comp_type": "either"
+    },
+    {
+     "n": 7,
+     "pop": "D",
+     "comparator": "Cisplatin + etoposide OR carboplatin + etoposide",
+     "comp_type": "either"
+    }
+   ],
+   "removed": 0,
+   "outcomes": [
+    "Safety (per outcomes guidance)",
+    "Overall survival",
+    "Symptoms of the disease",
+    "HRQoL, generic (SF-36)",
+    "HRQoL, disease-specific (EORTC QLQ-C30, QLQ-LC13)",
+    "Health status (EQ-5D)",
+    "Progression-free survival",
+    "Objective response rate",
+    "Duration of response"
+   ],
+   "outcomes_descriptive": [],
+   "subgroups": [
+    "Previous immune checkpoint inhibitor",
+    "CNS metastasis",
+    "Liver metastasis",
+    "Previous chest radiotherapy",
+    "Chemotherapy-free interval (3 to <6 vs 6+ months)"
+   ],
+   "extracted_by": "JCA Atlas (santen-ipma.github.io/jca-atlas), from Section 1 and 3 of the published report"
+  }
+ },
+ {
+  "id": "JCA-MP-2024-12",
+  "kind": "backtest",
+  "label": "Onasemnogene abeparvovec backtest",
+  "note": "Blind backtest against the published JCA (JCA-MP-2024-12). The scope is sealed in this file and is sent to the model only in the scoring step.",
+  "asset": {
+   "name": "Itvisma",
+   "inn": "onasemnogene abeparvovec (intrathecal)",
+   "ta": "neurology",
+   "rare": true,
+   "indication": "Patients 6 months of age and older with 5q spinal muscular atrophy (SMA) with a bi-allelic mutation in the SMN1 gene",
+   "mechanism": "AAV9 gene therapy delivering SMN1, single intrathecal dose.",
+   "evidence": "STEER: phase 3, randomised, sham-controlled trial in treatment-naive patients aged 2 to under 18 years with SMA type 2 who can sit but have never walked independently; primary endpoint change in HFMSE. STRENGTH: phase 3b, open-label, single-arm study in patients aged 2 to under 18 years who stopped nusinersen or risdiplam.",
+   "cutoff": "2025-09-08",
+   "blind": true
+  },
+  "truth": {
+   "jca": "JCA-MP-2024-12",
+   "source": "https://health.ec.europa.eu/publications/joint-clinical-assessment-report-onasemnogene-abeparvovec-itvisma_en",
+   "report": "https://health.ec.europa.eu/document/download/29644070-c917-4398-a790-8a6fb2790571_en?filename=hta_jca_mp_202412_onasemnogene-abeparvovec_report_en.pdf",
+   "populations": [
+    {
+     "id": "1",
+     "label": "Full claimed indication",
+     "definition": "Patients 2 years and older with 5q SMA with bi-allelic SMN1 mutation"
+    },
+    {
+     "id": "2",
+     "label": "≤ 13.5 kg, ≤ 3 SMN2 copies",
+     "definition": "Patients 2 years and older weighing ≤ 13.5 kg with ≤ 3 SMN2 copies"
+    },
+    {
+     "id": "4",
+     "label": "≤ 4 SMN2 copies",
+     "definition": "Patients 2 years and older with ≤ 4 SMN2 copies"
+    },
+    {
+     "id": "5",
+     "label": "Non-ambulant, ≤ 4 SMN2 copies",
+     "definition": "Non-ambulant patients 2 years and older with ≤ 4 SMN2 copies"
+    },
+    {
+     "id": "6",
+     "label": "≥ 4 SMN2 copies, type 2–4 or undefined",
+     "definition": "Patients 2 years and older with ≥ 4 SMN2 copies and SMA type 2, 3, 4 or undefined"
+    },
+    {
+     "id": "7",
+     "label": "≥ 4 SMN2 copies",
+     "definition": "Patients 2 years and older with ≥ 4 SMN2 copies"
+    }
+   ],
+   "picos": [
+    {
+     "n": 1,
+     "pop": "1",
+     "comparator": "Nusinersen",
+     "comp_type": "single"
+    },
+    {
+     "n": 2,
+     "pop": "1",
+     "comparator": "Risdiplam",
+     "comp_type": "single"
+    },
+    {
+     "n": 3,
+     "pop": "1",
+     "comparator": "Best supportive care",
+     "comp_type": "single"
+    },
+    {
+     "n": 4,
+     "pop": "1",
+     "comparator": "OA IV",
+     "comp_type": "single"
+    },
+    {
+     "n": 5,
+     "pop": "2",
+     "comparator": "OA IV",
+     "comp_type": "single"
+    },
+    {
+     "n": 8,
+     "pop": "4",
+     "comparator": "Nusinersen",
+     "comp_type": "single"
+    },
+    {
+     "n": 9,
+     "pop": "4",
+     "comparator": "Risdiplam",
+     "comp_type": "single"
+    },
+    {
+     "n": 10,
+     "pop": "5",
+     "comparator": "Nusinersen",
+     "comp_type": "single"
+    },
+    {
+     "n": 11,
+     "pop": "5",
+     "comparator": "Risdiplam",
+     "comp_type": "single"
+    },
+    {
+     "n": 12,
+     "pop": "6",
+     "comparator": "Individualised treatment: nusinersen; risdiplam; best supportive care",
+     "comp_type": "individualised"
+    },
+    {
+     "n": 13,
+     "pop": "6",
+     "comparator": "Individualised treatment: nusinersen; risdiplam",
+     "comp_type": "individualised"
+    },
+    {
+     "n": 14,
+     "pop": "7",
+     "comparator": "Individualised treatment: watchful waiting; best supportive care",
+     "comp_type": "individualised"
+    }
+   ],
+   "removed": 2,
+   "outcomes": [
+    "Motor development milestones (WHO)",
+    "Bulbar function",
+    "Enteral nutrition",
+    "Event-free survival",
+    "HRQoL (generic and/or disease-specific)",
+    "Health status (EQ-5D / EQ-5D-Y, QALY-convertible)",
+    "Neuromuscular/motor function (HFMSE, RULM, CHOP-INTEND, HINE-2, MFM32)",
+    "Overall survival",
+    "Respiratory function (FVC, MIP, MEP)",
+    "Symptoms of the disease",
+    "Safety (per outcomes guidance)",
+    "Specific AEs: cardiac, hepatotoxicity, DRG toxicity"
+   ],
+   "outcomes_descriptive": [],
+   "subgroups": [
+    "Prior treatment status",
+    "SMA type",
+    "Prior treatment by SMA type",
+    "Motor/ambulatory status",
+    "Age range",
+    "SMN2 copy number",
+    "Symptomatic vs pre-symptomatic"
+   ],
+   "extracted_by": "JCA Atlas (santen-ipma.github.io/jca-atlas), from Section 1 and 3 of the published report"
+  }
+ },
+ {
+  "id": "JCA-MP-2024-14",
+  "kind": "backtest",
+  "label": "Camizestrant backtest",
+  "note": "Blind backtest against the published JCA (JCA-MP-2024-14). The scope is sealed in this file and is sent to the model only in the scoring step.",
+  "asset": {
+   "name": "Etcamah",
+   "inn": "camizestrant",
+   "ta": "oncology",
+   "rare": false,
+   "indication": "Camizestrant in combination with a CDK4/6 inhibitor (palbociclib, ribociclib, or abemaciclib) for adult patients with hormone receptor (HR)-positive, HER2-negative, locally advanced or metastatic breast cancer upon detection of ESR1-mutation during first-line endocrine-based therapy. In pre- or peri-menopausal women and in men, combined with a luteinizing hormone releasing hormone (LHRH) agonist.",
+   "mechanism": "Oral selective oestrogen receptor degrader (SERD), combined with a CDK4/6 inhibitor.",
+   "evidence": "SERENA-6: phase 3, double-blind, randomised trial in patients with HR+/HER2- advanced breast cancer on first-line aromatase inhibitor + CDK4/6 inhibitor, with an ESR1 mutation detected by serial ctDNA testing before disease progression. Switch to camizestrant + the same CDK4/6 inhibitor vs continued aromatase inhibitor + CDK4/6 inhibitor. Primary endpoint progression-free survival.",
+   "cutoff": "2025-09-26",
+   "blind": true
+  },
+  "truth": {
+   "jca": "JCA-MP-2024-14",
+   "source": "https://health.ec.europa.eu/publications/joint-clinical-assessment-report-camizestrant-etcamah_en",
+   "report": "https://health.ec.europa.eu/document/download/4996ae64-1901-4fe7-b72b-f5d0dabdb2e2_en?filename=hta_jca_mp_202414_camizestrant_report_en.pdf",
+   "populations": [
+    {
+     "id": "1",
+     "label": "Full claimed indication",
+     "definition": "Adults with ER+/HER2- locally advanced or metastatic breast cancer with an ESR1 mutation detected during 1L endocrine therapy + CDK4/6 inhibitor, without progression"
+    },
+    {
+     "id": "2",
+     "label": "Women",
+     "definition": "Women with ER+/HER2- advanced breast cancer, ESR1 mutation detected during 1L endocrine therapy + CDK4/6 inhibitor, without progression"
+    },
+    {
+     "id": "3",
+     "label": "Men",
+     "definition": "Men with ER+/HER2- advanced breast cancer, ESR1 mutation detected during 1L endocrine therapy + CDK4/6 inhibitor, without progression"
+    }
+   ],
+   "picos": [
+    {
+     "n": 1,
+     "pop": "1",
+     "comparator": "CDK4/6 inhibitor + non-steroidal AI (anastrozole, letrozole), continued",
+     "comp_type": "single"
+    },
+    {
+     "n": 2,
+     "pop": "1",
+     "comparator": "CDK4/6 inhibitor + fulvestrant",
+     "comp_type": "single"
+    },
+    {
+     "n": 3,
+     "pop": "1",
+     "comparator": "AI monotherapy (anastrozole, letrozole, exemestane)",
+     "comp_type": "single"
+    },
+    {
+     "n": 6,
+     "pop": "2",
+     "comparator": "Continued CDK4/6 inhibitor (ribociclib, abemaciclib or palbociclib) + non-steroidal AI or fulvestrant",
+     "comp_type": "either"
+    },
+    {
+     "n": 7,
+     "pop": "3",
+     "comparator": "Palbociclib + non-steroidal AI, continued",
+     "comp_type": "single"
+    }
+   ],
+   "removed": 2,
+   "outcomes": [
+    "Overall survival",
+    "Progression-free survival (RECIST 1.1)",
+    "PFS2",
+    "Objective response rate (confirmed CR or PR)",
+    "Symptoms of the disease",
+    "HRQoL, generic (EQ-5D, SF-36)",
+    "HRQoL, disease-specific (EORTC QLQ-C30)",
+    "Safety (per outcomes guidance)"
+   ],
+   "outcomes_descriptive": [],
+   "subgroups": [
+    "Type of CDK4/6 inhibitor",
+    "Menopausal status",
+    "Disease-free interval",
+    "Site of disease (visceral vs non-visceral)",
+    "Time from start of AI + CDK4/6 inhibitor to randomisation (< 18 vs ≥ 18 months)",
+    "ESR1 mutation detected at first vs subsequent ctDNA test",
+    "Type of prior adjuvant treatment"
+   ],
+   "extracted_by": "JCA Atlas (santen-ipma.github.io/jca-atlas), from Section 1 and 3 of the published report"
+  }
+ }
+]

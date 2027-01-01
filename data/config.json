@@ -1,0 +1,421 @@
+{
+  "version": "2026-11-27",
+  "note": "Official agency and guideline domains each simulated country may search and read. The model service must restrict web search and page reading to these domains.",
+  "default_countries": [
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "NL",
+    "BE",
+    "SE",
+    "PL"
+  ],
+  "countries": [
+    {
+      "code": "AT",
+      "name": "Austria",
+      "lang": "German",
+      "bodies": "AIHTA; Dachverband der Sozialversicherungsträger (EKO reimbursement code)",
+      "domains": [
+        "aihta.at",
+        "sozialversicherung.at",
+        "basg.gv.at"
+      ]
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "lang": "Dutch / French",
+      "bodies": "RIZIV-INAMI (CTG-CRM reimbursement); KCE",
+      "domains": [
+        "fgov.be"
+      ]
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "lang": "Bulgarian",
+      "bodies": "NCPHA (HTA); National Council on Prices and Reimbursement",
+      "domains": [
+        "ncpha.government.bg",
+        "ncpr.bg"
+      ]
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "lang": "Croatian",
+      "bodies": "HZZO (reimbursement lists); HALMED",
+      "domains": [
+        "hzzo.hr",
+        "halmed.hr"
+      ]
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "lang": "Greek",
+      "bodies": "Ministry of Health; Health Insurance Organisation (GeSY)",
+      "domains": [
+        "moh.gov.cy",
+        "gesy.org.cy"
+      ]
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "lang": "Czech",
+      "bodies": "SÚKL (pricing and reimbursement)",
+      "domains": [
+        "sukl.gov.cz"
+      ]
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "lang": "Danish",
+      "bodies": "Medicinrådet (Danish Medicines Council)",
+      "domains": [
+        "medicinraadet.dk",
+        "laegemiddelstyrelsen.dk"
+      ]
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "lang": "Estonian",
+      "bodies": "Tervisekassa (Health Insurance Fund); Ravimiamet",
+      "domains": [
+        "tervisekassa.ee",
+        "ravimiamet.ee"
+      ]
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "lang": "Finnish / Swedish",
+      "bodies": "Fimea; COHERE / PALKO; HILA (pricing board); Käypä hoito guidelines",
+      "domains": [
+        "fimea.fi",
+        "palko.fi",
+        "hila.fi",
+        "kaypahoito.fi"
+      ]
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "lang": "French",
+      "bodies": "HAS (Transparency Committee, CEESP)",
+      "domains": [
+        "has-sante.fr",
+        "ansm.sante.fr"
+      ]
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "lang": "German",
+      "bodies": "G-BA (AMNOG benefit assessment, zweckmäßige Vergleichstherapie); IQWiG; AWMF guidelines",
+      "domains": [
+        "g-ba.de",
+        "iqwig.de",
+        "awmf.org"
+      ]
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "lang": "Greek",
+      "bodies": "HTA Committee of the Ministry of Health; EOF",
+      "domains": [
+        "moh.gov.gr",
+        "eof.gr"
+      ]
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "lang": "Hungarian",
+      "bodies": "NNGYK (HTA department); NEAK (reimbursement)",
+      "domains": [
+        "nngyk.gov.hu",
+        "neak.gov.hu"
+      ]
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "lang": "English",
+      "bodies": "NCPE; HSE; HIQA",
+      "domains": [
+        "ncpe.ie",
+        "hse.ie",
+        "hiqa.ie"
+      ]
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "lang": "Italian",
+      "bodies": "AIFA (CSE); AGENAS; ISS guideline system",
+      "domains": [
+        "aifa.gov.it",
+        "agenas.gov.it",
+        "iss.it"
+      ]
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "lang": "Latvian",
+      "bodies": "National Health Service (NVD); State Agency of Medicines",
+      "domains": [
+        "vmnvd.gov.lv",
+        "zva.gov.lv"
+      ]
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania",
+      "lang": "Lithuanian",
+      "bodies": "VLK (National Health Insurance Fund); State Medicines Control Agency",
+      "domains": [
+        "vlk.lt",
+        "vvkt.lt"
+      ]
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "lang": "French / German",
+      "bodies": "CNS; Ministry of Health",
+      "domains": [
+        "cns.public.lu",
+        "sante.public.lu"
+      ]
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "lang": "English",
+      "bodies": "Ministry for Health (Government Formulary List)",
+      "domains": [
+        "health.gov.mt",
+        "gov.mt"
+      ]
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "lang": "Dutch",
+      "bodies": "Zorginstituut Nederland; Farmacotherapeutisch Kompas; Richtlijnendatabase",
+      "domains": [
+        "zorginstituutnederland.nl",
+        "farmacotherapeutischkompas.nl",
+        "richtlijnendatabase.nl"
+      ]
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "lang": "Polish",
+      "bodies": "AOTMiT; Ministry of Health reimbursement lists",
+      "domains": [
+        "aotm.gov.pl",
+        "gov.pl"
+      ]
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "lang": "Portuguese",
+      "bodies": "INFARMED (SiNATS); DGS clinical norms",
+      "domains": [
+        "infarmed.pt",
+        "dgs.pt"
+      ]
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "lang": "Romanian",
+      "bodies": "ANMDMR (HTA); CNAS",
+      "domains": [
+        "anm.ro",
+        "cnas.ro"
+      ]
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "lang": "Slovak",
+      "bodies": "Ministry of Health (categorisation); NIHO",
+      "domains": [
+        "health.gov.sk",
+        "niho.sk"
+      ]
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "lang": "Slovenian",
+      "bodies": "ZZZS; JAZMP",
+      "domains": [
+        "zzzs.si",
+        "jazmp.si"
+      ]
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "lang": "Spanish",
+      "bodies": "AEMPS (Informes de Posicionamiento Terapéutico); Ministry of Health (CIPM); RedETS",
+      "domains": [
+        "aemps.gob.es",
+        "sanidad.gob.es"
+      ]
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "lang": "Swedish",
+      "bodies": "TLV; NT-rådet (Janusinfo); Regional Cancer Centres; Socialstyrelsen",
+      "domains": [
+        "tlv.se",
+        "janusinfo.se",
+        "cancercentrum.se",
+        "socialstyrelsen.se"
+      ]
+    }
+  ],
+  "eu_domains": [
+    "ema.europa.eu",
+    "eur-lex.europa.eu",
+    "eunethta.eu",
+    "clinicaltrials.gov",
+    "euclinicaltrials.eu",
+    "clinicaltrialsregister.eu",
+    "ncbi.nlm.nih.gov",
+    "pubmed.ncbi.nlm.nih.gov",
+    "pmc.ncbi.nlm.nih.gov"
+  ],
+  "jca_domains": [
+    "health.ec.europa.eu"
+  ],
+  "therapeutic_areas": [
+    {
+      "id": "oncology",
+      "name": "Oncology",
+      "domains": [
+        "esmo.org",
+        "eano.eu",
+        "siope.eu"
+      ]
+    },
+    {
+      "id": "haematology",
+      "name": "Haematology",
+      "domains": [
+        "ehaweb.org"
+      ]
+    },
+    {
+      "id": "ophthalmology",
+      "name": "Ophthalmology",
+      "domains": [
+        "eugs.org",
+        "escrs.org",
+        "euretina.org",
+        "eucornea.org",
+        "rcophth.ac.uk",
+        "aao.org",
+        "sfo-online.fr",
+        "dog.org"
+      ]
+    },
+    {
+      "id": "neurology",
+      "name": "Neurology and neuromuscular",
+      "domains": [
+        "ean.org",
+        "treat-nmd.org"
+      ]
+    },
+    {
+      "id": "cardiology",
+      "name": "Cardiovascular",
+      "domains": [
+        "escardio.org"
+      ]
+    },
+    {
+      "id": "immunology",
+      "name": "Immunology and rheumatology",
+      "domains": [
+        "eular.org"
+      ]
+    },
+    {
+      "id": "respiratory",
+      "name": "Respiratory",
+      "domains": [
+        "ersnet.org"
+      ]
+    },
+    {
+      "id": "gastro",
+      "name": "Gastroenterology and hepatology",
+      "domains": [
+        "ueg.eu",
+        "ecco-ibd.eu",
+        "easl.eu"
+      ]
+    },
+    {
+      "id": "dermatology",
+      "name": "Dermatology",
+      "domains": [
+        "eadv.org"
+      ]
+    },
+    {
+      "id": "endocrine",
+      "name": "Endocrine and metabolic",
+      "domains": [
+        "ese-hormones.org",
+        "easd.org"
+      ]
+    },
+    {
+      "id": "infectious",
+      "name": "Infectious disease",
+      "domains": [
+        "escmid.org"
+      ]
+    },
+    {
+      "id": "other",
+      "name": "Other",
+      "domains": []
+    }
+  ],
+  "rare_domains": [
+    "orpha.net"
+  ],
+  "models": [
+    {
+      "id": "balanced",
+      "label": "Balanced"
+    },
+    {
+      "id": "thorough",
+      "label": "Thorough"
+    },
+    {
+      "id": "fast",
+      "label": "Fast"
+    }
+  ]
+}
